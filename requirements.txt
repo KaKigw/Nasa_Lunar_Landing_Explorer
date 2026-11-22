@@ -1,0 +1,19 @@
+# Terrain data and plotting
+rasterio
+numpy
+matplotlib
+
+# Descent simulation and optimization
+scipy
+
+# Simulation datasets and machine learning
+pandas
+pyarrow
+scikit-learn
+
+# Interactive app
+streamlit
+plotly
+
+# Tests
+pytest
