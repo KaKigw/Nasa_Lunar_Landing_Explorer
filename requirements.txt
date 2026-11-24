@@ -17,3 +17,6 @@ plotly
 
 # Tests
 pytest
+
+jupyterlab
+ipykernel
